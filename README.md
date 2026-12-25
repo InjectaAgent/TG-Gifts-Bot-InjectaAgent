@@ -1,16 +1,20 @@
-## Hi there 👋
+# injecta
 
-<!--
-**InjectaAgent/InjectaAgent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+telegram-бот для поиска информации по профилям telegram и nft-подаркам.
 
-Here are some ideas to get you started:
+## как пользоваться
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+найди бота в телеграме по запросу `InjectaAgent` или через официальный сайт https://yykwi.cyou/.
+
+отправь боту:
+
+- `@username`, id или ссылку `t.me/...` — покажет профиль
+- nft-подарок в формате `Collection-12345` (например `JoyfulBundle-76476`) — покажет владельца и историю
+
+## что умеет
+
+- поиск по `@username`, id или ссылке `t.me/...`
+- поиск по nft-подарку в формате `Collection-12345`
+- показывает: id, username, телефоны, изменения профиля (история имён), примерную дату появления, подарочные связи, вероятных знакомых
+- для nft — текущего владельца и историю владения
+- дневной лимит поисков, реферальная система, репутация профилей, счетчик просмотров
